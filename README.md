@@ -4,7 +4,7 @@ Follow the steps below to download the repository and set up the environment on 
 
 ### 1. Install Pixi
 
-If you haven't installed Pixi yet, follow the instructions on the [official Pixi installation page](https://pixi.sh/latest/) for your OS.
+If you haven't installed Pixi yet, follow the instructions on the [official Pixi installation page](https://pixi.prefix.dev/latest/#installation) for your OS.
 
 ### 2. Clone the repository and install the environment.
 
