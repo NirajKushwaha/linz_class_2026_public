@@ -1,0 +1,23 @@
+[workspace]
+authors = ["Niraj Kushwaha <nirajkkushwaha1@gmail.com>"]
+channels = ["conda-forge"]
+name = "linz_class"
+platforms = [
+    "linux-64",
+    "win-64",
+    "osx-64",
+    "osx-arm64"
+]
+version = "0.1.0"
+
+[tasks]
+
+[dependencies]
+python = "3.12.*"
+numpy = ">=2.5.5,<3"
+pandas = ">=3.1.2,<4"
+matplotlib = ">=3.11.2,<4"
+statsmodels = ">=0.15.0,<0.16"
+ipykernel = ">=7.4.0,<8"
+scikit-learn = ">=1.9.1,<2"
+jupyterlab = ">=4.6.7,<5"
